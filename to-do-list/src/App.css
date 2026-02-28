@@ -6,7 +6,6 @@
   font-family: Arial, sans-serif;
 }
 
-
 body {
   background-color: #f2f4f8;
   display: flex;
@@ -15,29 +14,30 @@ body {
 }
 
 .main-container {
-height: 100vh;
+  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-
 .todo-card {
   background-color: white;
+  color: #1e293b;
+
   padding: 20px;
   border-radius: 10px;
   width: 100%;
-  max-width: 400px;   
-  min-width: 280px;   
+  max-width: 400px;
+  min-width: 280px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-
 .text {
   text-align: center;
+  color: #111827;
+
   margin-bottom: 20px;
 }
-
 
 .input-container {
   display: flex;
@@ -77,6 +77,10 @@ li {
   padding: 8px;
   border-radius: 5px;
   margin-bottom: 8px;
+}
+li span {
+  color: #1e293b;
+  font-weight: 500;
 }
 
 li button {
