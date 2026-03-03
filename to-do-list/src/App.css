@@ -84,14 +84,33 @@ li span {
 }
 
 li button {
-  background-color: #ef4444;
   border: none;
-  color: white;
   padding: 5px 8px;
   border-radius: 4px;
   cursor: pointer;
+  margin-left: 5px;
 }
 
-li button:hover {
+li .delete-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+li .delete-btn:hover {
   background-color: #b91c1c;
+}
+
+li .move-btn {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+}
+
+li .move-btn:hover {
+  background-color: #e5e7eb;
+}
+
+.button-group {
+  display: flex;
+  gap: 5px;
 }
